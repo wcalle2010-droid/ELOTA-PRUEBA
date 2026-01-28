@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Formulario de Registro</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      padding: 20px;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    .respuestas {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .casillero {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 14px;
+      padding: 6px 4px;
+    }
+    button {
+      margin-top: 25px;
+      padding: 12px;
+      width: 100%;
+      background: #1976d2;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #125aa0;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>EVALUACIÓN LOCAL DE TAYACAJA – ELOTA 2026</h1>
+    <div style="text-align:center; margin-bottom:20px;">
+      <img src="elota2026.png" alt="ELOTA 2026" style="max-width:100%; height:auto; border-radius:8px; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+    </div>
+
+    <form id="formulario" method="post" data-orden="true">
+      <label>Apellidos y Nombres</label>
+      <input type="text" name="nombres" required />
+
+      <label>Institución Educativa</label>
+      <select name="institucion" required>
+        <option value="">Seleccione</option>
+        <option>ABRAHAM VALDELOMAR PINTO</option>	
+<option>ALEJANDRO TOLEDO MANRIQUE</option>	
+<option>ALFONSO UGARTE Y VERNAL</option>	
+<option>ALIPIO PONCE VASQUEZ</option>	
+<option>ANDRÉS AVELINO CÁCERES (ACCO)</option>	
+<option>ANDRÉS AVELINO CÁCERES (CEDRO)</option>	
+<option>ANTONIO RAIMONDI</option>	
+<option>AUGUSTO SALAZAR BONDY</option>	
+<option>BERTOLT BRECHT </option>	
+<option>CARLOS AUGUSTO SALAVERRY</option>	
+<option>CARLOS NORIEGA JIMÉNEZ </option>	
+<option>CASAY</option>	
+<option>CEPAE</option>	
+<option>CÉSAR VALLEJO (PACTI)</option>	
+<option>CÉSAR VALLEJO (MIRAFLORES)</option>	
+<option>CESAR VALLEJO MENDOZA</option>	
+<option>CIENTIFICO DE LOS ANDES </option>	
+<option>CIRO ALEGRÍA BAZÁN </option>	
+<option>DANIEL ALOMIA ROBLES</option>	
+<option>DANIEL HERNÁNDEZ </option>	
+<option>DIVINO MAESTRO</option>	
+<option>ENRIQUE LOPEZ ALBUJAR</option>	
+<option>ENRIQUETA SAMANEZ DE HERMOZA </option>	
+<option>GERMÁN CARO RÍOS</option>	
+<option>INGENIERIA</option>	
+<option>JAVIER PRADO UGARTECHE</option>	
+<option>JESUS DE BELEN</option>	
+<option>JORGE BASADRE GROHMAN</option>	
+<option>JOSÉ ANTONIO ENCINAS</option>	
+<option>JOSÉ CARLOS MARIATEGUI</option>	
+<option>JOSÉ CARLOS MARIÁTEGUI</option>	
+<option>JOSE GALVEZ EGUSQUIZA</option>	
+<option>JOSE MARIA ARGUEDAS ALTAMIRANO</option>	
+<option>JUAN CARLOS COMUN GAVILAN</option>	
+<option>JUAN GUTEMBERG</option>	
+<option>JUAN VELAZCO ALVARDO</option>	
+<option>JULIO CESAR TELLO</option>	
+<option>LEONCIO PRADO GUTIÉRREZ </option>	
+<option>LOS LIBERTADORES DE AMÉRICA </option>	
+<option>LUIS FEDERICO SALAS GUEVARA SCHUTZ </option>	
+<option>MANUEL COVEÑAS NAQUICHE</option>	
+<option>MANUEL GONZALES PRADA</option>	
+<option>MANUEL SCORZA TORRES</option>	
+<option>MARIA INMACULADA CONCEPCION</option>	
+<option>MARIO VARGAS LLOSA</option>	
+<option>MARISCAL  CACERES (TUCUMA)</option>	
+<option>MARISCAL CÁCERES (DH)</option>	
+<option>MARISCAL CASTILLA (QUICHUAS)</option>	
+<option>MARISCAL CASTILLA (DH)</option>	
+<option>MI PERÚ </option>	
+<option>MICAELA BASTIDAS PUYUCAHUA (QUICHUAS)</option>	
+<option>MICAELA BASTIDAS PUYUCAHUA (ACRAQUIA)</option>	
+<option>MIGUEL GRAU SEMINARIO </option>	
+<option>NUESTRA SEÑORA DE LA ASUNCIÓN </option>	
+<option>NUESTRA SEÑORA DE LOURDES </option>	
+<option>RAMIRO VILLAVERDE LAZO</option>	
+<option>RAUL PORRAS BARRENECHEA</option>	
+<option>RICARDO PALMA</option>	
+<option>SAN ANTONIO</option>	
+<option>SAN CRISTOBAL DE HUAYRAPIRI</option>	
+<option>SAN FERNANDO</option>	
+<option>SAN JOSÉ </option>	
+<option>SAN JUAN BAUTISTA</option>	
+<option>SAN JUAN DE PALTARUMII</option>	
+<option>SAN LUCAS</option>	
+<option>SAN MIGUEL</option>	
+<option>SANTA CRUZ</option>	
+<option>SANTA CRUZ DE ILA</option>	
+<option>SANTIAGO</option>	
+<option>SANTIAGO ANTUNEZ DE MAYOLO (COLCABAMBA)</option>	
+<option>SANTIAGO ANTUNEZ DE MAYOLO (AHUAYCHA)</option>	
+<option>SANTISIMO DE JESUS</option>	
+<option>TUPAC AMARU II</option>	
+	<option>VILLA REAL </option>	
+
+      </select>
+
+      <label>Grado</label>
+      <select name="grado" required>
+        <option value="">Seleccione</option>
+        <option>1°</option>
+        <option>2°</option>
+        <option>3°</option>
+        <option>4°</option>
+        <option>5°</option>
+      </select>
+
+      <label>DNI</label>
+      <input type="text" name="dni" maxlength="8" required />
+
+      <label>Edad</label>
+      <input type="number" name="edad" min="3" max="99" required />
+
+      <label>Sexo</label>
+      <select name="sexo" required>
+        <option value="">Seleccione</option>
+        <option value="F">Femenino</option>
+        <option value="M">Masculino</option>
+      </select>
+
+      <label>Respuestas (A, B, C, D del 1 al 50)</label>
+      <div class="respuestas" id="respuestas"></div>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+
+  <script>
+    const contenedor = document.getElementById('respuestas');
+    for (let i = 1; i <= 50; i++) {
+      const div = document.createElement('div');
+      div.className = 'casillero';
+
+      const numero = document.createElement('strong');
+      numero.textContent = i + ':';
+      div.appendChild(numero);
+
+      ['A','B','C','D'].forEach(op => {
+        const label = document.createElement('label');
+        label.style.marginRight = '12px';
+
+        const radio = document.createElement('input');
+        radio.type = 'radio';
+        radio.name = 'respuesta_' + i;
+        radio.value = op;
+
+        label.appendChild(radio);
+        label.append(' ' + op);
+        div.appendChild(label);
+      });
+
+      contenedor.appendChild(div);
+    }
+
+    document.getElementById('formulario').addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const form = e.target;
+      const data = new FormData(form);
+
+      fetch('https://script.google.com/macros/s/AKfycbwi8t3uJTbSgHHdaNQPRvOKziXFAoe2QJe66IysYpBIchXMombFFZZgD_pDWNcMCFRB/exec', {
+        method: 'POST',
+        body: data
+      })
+      .then(() => {
+        alert('Respuestas enviadas correctamente');
+        form.reset();
+      })
+      .catch(() => {
+        alert('Error al enviar las respuestas');
+      });
+    });
+  </script>
+</body>
+</html>
